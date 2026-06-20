@@ -1,0 +1,7 @@
+.venv/
+reports/
+__pycache__/
+*.py[cod]
+.agents/
+.ruff_cache/
+uv.lock

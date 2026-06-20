@@ -1,0 +1,14 @@
+[project]
+name = "demographics-pipeline"
+version = "0.1.0"
+description = "Command-line pipeline for Data USA population analytics"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "requests>=2.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.18",
+]
